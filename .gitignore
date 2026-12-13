@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+*.log
+
+# Personal test notes, not part of the project
+InferLens user flows and test checklist.pdf
