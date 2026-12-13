@@ -1,5 +1,7 @@
 # InferLens
 
+**[Try it live →](https://harshithasivalingala.github.io/Inferlens/)**
+
 InferLens benchmarks LLM endpoints from your browser. Point it at Ollama on your laptop, a vLLM box, Groq, OpenRouter or anything else that speaks the OpenAI API, pick what you want to know, and it sends real prompts, times every token and writes up what it found.
 
 I built it because the numbers I cared about were scattered. Provider pages list throughput, `ollama run --verbose` gives one eval rate, and none of it answers the questions you have when choosing a model: how long until the first word shows up? Does it slow down on a long document? Does caching actually help? What happens when four people use it at once? InferLens asks those questions the same way for every model, so local and cloud models sit side by side in one report.
@@ -9,6 +11,8 @@ There's no backend and nothing to install. Requests go straight from your browse
 ![A report comparing qwen3.5:9b on a MacBook with Qwen 27B on Groq](docs/screenshot.png)
 
 ## Try it
+
+The quickest way is the [hosted version](https://harshithasivalingala.github.io/Inferlens/). To run it yourself:
 
 ```bash
 git clone https://github.com/HarshithaSivalingala/Inferlens.git
