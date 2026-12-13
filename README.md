@@ -96,10 +96,6 @@ npm test
 
 This needs Node 20 or newer and no dependencies. It covers the stats, the streaming client against a stubbed `fetch` (SSE parsing, think tags, retries, rate-limit waits and caps), every benchmark end to end against a simulated server, so no real model or API key is needed, and a full run through to the exported report.
 
-## Deploying
+## License
 
-It's a static site. On GitHub, go to **Settings → Pages → Source: GitHub Actions** and the included workflow publishes every push to `main`. Any other static host works too; just serve the folder.
-
-## Fonts
-
-The UI uses [Geist and Geist Mono](https://github.com/vercel/geist-font) (SIL Open Font License 1.1), loaded from Google Fonts. No font files are stored in this repo, and if Google Fonts is unreachable the system font takes over.
+MIT. See [LICENSE](LICENSE).
