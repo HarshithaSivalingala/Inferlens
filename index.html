@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InferLens: LLM inference benchmarks in your browser</title>
+  <meta name="description" content="Measure how fast your LLM endpoints really are: time to first token, output speed, long documents, prompt caching, reasoning and capacity. Runs in your browser.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/styles.css">
+  <!-- Set the theme before first paint to avoid a flash. -->
+  <script>
+    document.documentElement.dataset.theme = "light";
+    try { const t = localStorage.getItem("inferlens.theme"); if (t) document.documentElement.dataset.theme = JSON.parse(t); } catch {}
+  </script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#plan" aria-label="InferLens home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" class="logo-bg"/><circle cx="16" cy="16" r="8" class="logo-ring"/><path d="M10 19h4l2-5 2 7 2-2h2" class="logo-line"/></svg>
+      <span>InferLens</span>
+    </a>
+    <nav class="views" id="views" aria-label="Views"></nav>
+    <div class="top-right">
+      <span class="run-pill" id="runPill" hidden><i></i><span id="runPillText">Running</span></span>
+      <button class="icon-btn" id="themeBtn" aria-label="Switch theme" title="Light or dark">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 13.2A8.5 8.5 0 1 1 10.8 3a6.6 6.6 0 0 0 10.2 10.2z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="side" id="side" aria-label="Endpoints and lineup"></aside>
+    <main class="main" id="main"></main>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
